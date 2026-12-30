@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T15:53:05.706Z",
+  "lastUpdated": "2026-12-30T15:19:18.353Z",
   "totalTools": 80,
   "totalDeals": 10,
   "tools": [
@@ -229,7 +229,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "No offer today. The last one, four free months of Plus, closed on October 31, 2026.",
@@ -413,7 +413,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "No student price. Anthropic says it has no standing discounts for individual plans.",
@@ -548,7 +548,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -720,7 +720,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "No student price for new customers. The student discount closed to new sign-ups on June 25, 2026. If you already have it, you keep your rate until your plan ends.",
@@ -774,7 +774,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -957,7 +957,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "statusNote": "",
       "note": "Cursor became Grok Build on 30 November 2026 and has the same plans as Grok. If you already had an old plan (Pro $20, Pro+ $60 or Ultra $200 a month), you keep it at the same price until you switch or cancel. New customers cannot get the old plans.",
@@ -1058,7 +1058,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "note": "Tricentis bought Tabnine in July 2026, and Tabnine's price page now leads to the Tricentis contact form."
     },
@@ -1192,7 +1192,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1312,7 +1312,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1467,7 +1467,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1576,7 +1576,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1671,7 +1671,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1739,7 +1739,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1874,7 +1874,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -1984,7 +1984,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2051,7 +2051,10 @@
           "quote": "Personal For everyday communication $19 /mo 2 connected sources",
           "price": 19,
           "period": "month",
-          "highlight": false
+          "highlight": false,
+          "unseen": [
+            "yearly"
+          ]
         },
         {
           "name": "Pro",
@@ -2072,10 +2075,13 @@
           "quote": "Pro For communication power users $49 /mo All connected sourc",
           "price": 49,
           "period": "month",
-          "highlight": false
+          "highlight": false,
+          "unseen": [
+            "yearly"
+          ]
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2221,7 +2227,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2358,7 +2364,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2545,7 +2551,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2663,7 +2669,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2758,7 +2764,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -2900,7 +2906,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -3066,7 +3072,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -3219,7 +3225,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -3508,7 +3514,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -3596,7 +3602,7 @@
           "proof": "OFF-PEAK $0.15 $0.66 PEAK $0.3 $1.32"
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -3710,7 +3716,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "creditTiers": {
         "plans": [
@@ -3863,7 +3869,7 @@
             ]
           ]
         ],
-        "checked": "2026-12-29"
+        "checked": "2026-12-30"
       },
       "savings": [
         {
@@ -4117,7 +4123,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -4280,7 +4286,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -4485,7 +4491,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -4618,7 +4624,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -4944,7 +4950,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5090,7 +5096,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5157,7 +5163,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5245,7 +5251,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5391,7 +5397,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5510,7 +5516,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5679,7 +5685,7 @@
           "proof": "$119.88 $94.99 per year"
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "note": "Its maker filed for bankruptcy protection in October 2026. A US court approved the sale to a new owner in December, and the service keeps running for now.",
       "noteUrl": "https://finance.yahoo.com/technology/ai/articles/character-ai-wins-court-approval-180634400.html"
@@ -5808,7 +5814,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -5966,7 +5972,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6085,7 +6091,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6152,10 +6158,7 @@
           "quote": "Pro $25 /month Billed monthly E",
           "price": 25,
           "period": "month",
-          "highlight": false,
-          "unseen": [
-            "yearly"
-          ]
+          "highlight": false
         },
         {
           "name": "Teams",
@@ -6176,10 +6179,7 @@
           "quote": "Teams Popular $30 /month Per paid seat, b",
           "price": 30,
           "period": "user/month",
-          "highlight": false,
-          "unseen": [
-            "yearly"
-          ]
+          "highlight": false
         },
         {
           "name": "Enterprise",
@@ -6206,7 +6206,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6318,7 +6318,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6442,7 +6442,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6554,7 +6554,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "The Student plan is free for one year for university students, but the Zed docs say that new applications are currently paused.",
@@ -6780,7 +6780,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -6910,7 +6910,7 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7202,7 +7202,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7323,7 +7323,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7417,7 +7417,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7662,7 +7662,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7788,7 +7788,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7884,7 +7884,7 @@
           "highlight": true
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -7976,7 +7976,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -8165,7 +8165,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -8302,7 +8302,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -8441,7 +8441,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -8565,7 +8565,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -8699,7 +8699,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "No student price on its price page or in its help pages, HeyGen says.",
@@ -8821,7 +8821,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "studentNone": {
         "what": "No student price. Synthesia says it does not offer student discounts.",
@@ -8946,7 +8946,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true,
       "priceTab": "Studio"
     },
@@ -9018,7 +9018,10 @@
           "quote": "Creator $25 per user/month Go Creat",
           "price": 25,
           "period": "user/month",
-          "highlight": false
+          "highlight": false,
+          "unseen": [
+            "yearly"
+          ]
         },
         {
           "name": "Pro",
@@ -9042,7 +9045,10 @@
           "quote": "Pro Recommended $45 per user/month Go Pro 2",
           "price": 45,
           "period": "user/month",
-          "highlight": false
+          "highlight": false,
+          "unseen": [
+            "yearly"
+          ]
         },
         {
           "name": "Enterprise",
@@ -9069,7 +9075,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9170,7 +9176,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9337,7 +9343,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9462,7 +9468,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9575,7 +9581,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9717,7 +9723,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9850,7 +9856,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -9991,7 +9997,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -10157,7 +10163,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -10535,7 +10541,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -10655,7 +10661,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -10763,7 +10769,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -10832,7 +10838,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
@@ -11071,7 +11077,7 @@
           "highlight": false
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "onVendorPage": true
     },
     {
