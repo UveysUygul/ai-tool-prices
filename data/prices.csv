@@ -1,357 +1,357 @@
 tool,name,plan,kind,monthly_usd,yearly_per_month_usd,checked,source
-chatgpt,ChatGPT,Free,free,0,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Go,paid,8,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Plus,paid,20,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Pro 100,paid,100,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Pro 200,paid,200,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Pro 500,paid,500,,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Business Standard,paid,25,20,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Business Premium,paid,125,100,2026-12-31,https://chatgpt.com/pricing
-chatgpt,ChatGPT,Enterprise,custom,,,2026-12-31,https://chatgpt.com/pricing
-claude,Claude,Free,free,0,,2026-12-31,https://claude.com/pricing
-claude,Claude,Pro,paid,20,17,2026-12-31,https://claude.com/pricing
-claude,Claude,Max,paid,100,,2026-12-31,https://claude.com/pricing
-claude,Claude,Ultra,paid,200,,2026-12-31,https://claude.com/pricing
-claude,Claude,Team Standard,paid,25,20,2026-12-31,https://claude.com/pricing
-claude,Claude,Team Premium,paid,125,100,2026-12-31,https://claude.com/pricing
-claude,Claude,Enterprise,custom,,,2026-12-31,https://claude.com/pricing
-gemini,Gemini,Free,free,0,,2026-12-31,https://gemini.google/us/subscriptions/
-gemini,Gemini,Google AI Plus,paid,4.99,,2026-12-31,https://gemini.google/us/subscriptions/
-gemini,Gemini,Google AI Pro,paid,19.99,16.67,2026-12-31,https://gemini.google/us/subscriptions/
-gemini,Gemini,Google AI Ultra 5x,paid,99.99,,2026-12-31,https://gemini.google/us/subscriptions/
-gemini,Gemini,Google AI Ultra 20x,paid,199.99,,2026-12-31,https://gemini.google/us/subscriptions/
-grok,Grok,Free,free,0,,2026-12-31,https://grok.com/pricing
-grok,Grok,Plus,paid,8,,2026-12-31,https://grok.com/pricing
-grok,Grok,Premium,paid,30,,2026-12-31,https://grok.com/pricing
-grok,Grok,Super,paid,100,,2026-12-31,https://grok.com/pricing
-grok,Grok,Ultra,paid,200,,2026-12-31,https://grok.com/pricing
-grok,Grok,Enterprise,custom,,,2026-12-31,https://grok.com/pricing
-grok,Grok,Teams,paid,30,,2026-12-31,https://grok.com/pricing
-llama,Llama,Self-Hosted (Open Weights),free,0,,2026-12-31,https://dev.meta.ai/
-cursor,Cursor,Free,free,0,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Plus,paid,8,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Premium,paid,30,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Super,paid,100,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Ultra,paid,200,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Teams,paid,30,,2026-12-31,https://grok.com/pricing
-cursor,Cursor,Enterprise,custom,,,2026-12-31,https://grok.com/pricing
-tabnine,Tabnine,Code Assistant,custom,,,2026-12-31,https://www.tricentis.com/news/tricentis-acquires-tabnine
-tabnine,Tabnine,Agentic Platform,custom,,,2026-12-31,https://www.tricentis.com/news/tricentis-acquires-tabnine
-tabnine,Tabnine,Enterprise,custom,,,2026-12-31,https://www.tricentis.com/news/tricentis-acquires-tabnine
-devin,Devin (Windsurf),Free,free,0,,2026-12-31,https://devin.ai/pricing
-devin,Devin (Windsurf),Pro,paid,20,,2026-12-31,https://devin.ai/pricing
-devin,Devin (Windsurf),Max,paid,200,,2026-12-31,https://devin.ai/pricing
-devin,Devin (Windsurf),Teams,paid,80,,2026-12-31,https://devin.ai/pricing
-devin,Devin (Windsurf),Enterprise,custom,,,2026-12-31,https://devin.ai/pricing
-midjourney,Midjourney,Basic,paid,10,8,2026-12-31,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
-midjourney,Midjourney,Standard,paid,30,24,2026-12-31,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
-midjourney,Midjourney,Pro,paid,60,48,2026-12-31,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
-midjourney,Midjourney,Mega,paid,120,96,2026-12-31,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
-ideogram,Ideogram,Pay as you go,usage,,,2026-12-31,https://ideogram.ai/pricing
-ideogram,Ideogram,Plus,paid,20,16,2026-12-31,https://ideogram.ai/pricing
-ideogram,Ideogram,Pro,paid,60,48,2026-12-31,https://ideogram.ai/pricing
-ideogram,Ideogram,Max,paid,125,99,2026-12-31,https://ideogram.ai/pricing
-ideogram,Ideogram,Team,paid,30,24,2026-12-31,https://ideogram.ai/pricing
-ideogram,Ideogram,Enterprise,custom,,,2026-12-31,https://ideogram.ai/pricing
-flux,Flux,FLUX.2 [klein] 4B,usage,,,2026-12-31,https://bfl.ai/pricing
-flux,Flux,FLUX.2 [klein] 9B,usage,,,2026-12-31,https://bfl.ai/pricing
-flux,Flux,FLUX.2 [pro],usage,,,2026-12-31,https://bfl.ai/pricing
-flux,Flux,"FLUX 3 Video API (text/image to video, HD)",usage,,,2026-12-31,https://bfl.ai/pricing
-grammarly,Grammarly,Free,free,0,,2026-12-31,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
-grammarly,Grammarly,Pro,paid,30,12,2026-12-31,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
-grammarly,Grammarly,Enterprise,custom,,,2026-12-31,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
-jasper,Jasper,Pro,paid,69,59,2026-12-31,https://www.jasper.ai/pricing
-jasper,Jasper,Business,custom,,,2026-12-31,https://www.jasper.ai/pricing
-copyai,Copy.ai,Chat,paid,29,24,2026-12-31,https://www.copy.ai/prices
-copyai,Copy.ai,Growth,paid,,1000,2026-12-31,https://www.copy.ai/prices
-copyai,Copy.ai,Expansion,paid,,2000,2026-12-31,https://www.copy.ai/prices
-copyai,Copy.ai,Scale,paid,,3000,2026-12-31,https://www.copy.ai/prices
-copyai,Copy.ai,Enterprise,custom,,,2026-12-31,https://www.copy.ai/prices
-writesonic,Writesonic,Essentials,paid,99,79,2026-12-31,https://writesonic.com/pricing
-writesonic,Writesonic,Pro,paid,249,199,2026-12-31,https://writesonic.com/pricing
-writesonic,Writesonic,Scale,paid,499,399,2026-12-31,https://writesonic.com/pricing
-writesonic,Writesonic,Enterprise,custom,,,2026-12-31,https://writesonic.com/pricing
-rytr,Rytr,Free,free,0,,2026-12-31,https://rytr.me/pricing
-rytr,Rytr,Personal,paid,19,15,2026-12-31,https://rytr.me/pricing
-rytr,Rytr,Pro,paid,49,39,2026-12-31,https://rytr.me/pricing
-quillbot,QuillBot,Free,free,0,,2026-12-31,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
-quillbot,QuillBot,Premium,paid,19.95,8.33,2026-12-31,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
-quillbot,QuillBot,Team Plan (2–10 seats),paid,,7.5,2026-12-31,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
-quillbot,QuillBot,Team Plan (11–50 seats),paid,,6.66,2026-12-31,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
-quillbot,QuillBot,Team Plan (51+ seats),paid,,5.83,2026-12-31,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
-runway,Runway,Free,free,0,,2026-12-31,https://runway.com/pricing
-runway,Runway,Standard,paid,15,12,2026-12-31,https://runway.com/pricing
-runway,Runway,Pro,paid,35,28,2026-12-31,https://runway.com/pricing
-runway,Runway,Max,paid,95,76,2026-12-31,https://runway.com/pricing
-runway,Runway,Enterprise,custom,,,2026-12-31,https://runway.com/pricing
-elevenlabs,ElevenLabs,Free,free,0,,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Starter,paid,6,5,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Creator,paid,22,18.33,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Pro,paid,99,82.5,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Scale,paid,299,249.17,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Business,paid,990,825,2026-12-31,https://elevenlabs.io/pricing
-elevenlabs,ElevenLabs,Enterprise,custom,,,2026-12-31,https://elevenlabs.io/pricing
-suno,Suno,Free,free,0,,2026-12-31,https://suno.com/pricing
-suno,Suno,Pro,paid,10,8,2026-12-31,https://suno.com/pricing
-suno,Suno,Premier,paid,30,24,2026-12-31,https://suno.com/pricing
-suno,Suno,Platinum,paid,120,100,2026-12-31,https://suno.com/pricing
-udio,Udio,Free,free,0,,2026-12-31,https://www.udio.com/pricing
-udio,Udio,Standard,paid,10,,2026-12-31,https://www.udio.com/pricing
-udio,Udio,Pro,paid,30,,2026-12-31,https://www.udio.com/pricing
-descript,Descript,Free,free,0,,2026-12-31,https://www.descript.com/pricing
-descript,Descript,Hobbyist,paid,24,16,2026-12-31,https://www.descript.com/pricing
-descript,Descript,Creator,paid,35,24,2026-12-31,https://www.descript.com/pricing
-descript,Descript,Business,paid,65,50,2026-12-31,https://www.descript.com/pricing
-descript,Descript,Enterprise,custom,,,2026-12-31,https://www.descript.com/pricing
-youcom,You.com,Free,free,0,,2026-12-31,https://you.com/pricing
-youcom,You.com,Web Search API,usage,,,2026-12-31,https://you.com/pricing
-youcom,You.com,Extract API (Lite),usage,,,2026-12-31,https://you.com/pricing
-youcom,You.com,Answer API,usage,,,2026-12-31,https://you.com/pricing
-youcom,You.com,Research API (Lite),usage,,,2026-12-31,https://you.com/pricing
-youcom,You.com,Finance Research API (Deep),usage,,,2026-12-31,https://you.com/pricing
-youcom,You.com,Enterprise,custom,,,2026-12-31,https://you.com/pricing
-kagi,Kagi,Trial,free,0,,2026-12-31,https://kagi.com/pricing
-kagi,Kagi,Starter,paid,5,,2026-12-31,https://kagi.com/pricing
-kagi,Kagi,Professional,paid,10,,2026-12-31,https://kagi.com/pricing
-kagi,Kagi,Ultimate,paid,25,,2026-12-31,https://kagi.com/pricing
-kagi,Kagi,Duo,paid,14,12.6,2026-12-31,https://kagi.com/pricing
-kagi,Kagi,Family,paid,20,18,2026-12-31,https://kagi.com/pricing
-tavily,Tavily,Researcher,free,0,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Pay As You Go,usage,,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Project,paid,30,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Bootstrap,paid,100,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Startup,paid,220,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Growth,paid,500,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-tavily,Tavily,Enterprise,custom,,,2026-12-31,https://docs.tavily.com/documentation/api-credits
-deepseek,DeepSeek,Free Chat (Web & App),free,0,,2026-12-31,https://api-docs.deepseek.com/quick_start/pricing
-deepseek,DeepSeek,"API deepseek-flash (peak, cache miss)",usage,,,2026-12-31,https://api-docs.deepseek.com/quick_start/pricing
-deepseek,DeepSeek,"API deepseek-v4-pro (peak, cache miss)",usage,,,2026-12-31,https://api-docs.deepseek.com/quick_start/pricing
-lovable,Lovable,Free,free,0,,2026-12-31,https://docs.lovable.dev/introduction/subscription-plans.md
-lovable,Lovable,Pro,paid,25,20.83,2026-12-31,https://docs.lovable.dev/introduction/subscription-plans.md
-lovable,Lovable,Business,paid,50,41.67,2026-12-31,https://docs.lovable.dev/introduction/subscription-plans.md
-lovable,Lovable,Enterprise,custom,,,2026-12-31,https://docs.lovable.dev/introduction/subscription-plans.md
-mistral-ai,Mistral Vibe (formerly Le Chat),Free,free,0,,2026-12-31,https://mistral.ai/pricing
-mistral-ai,Mistral Vibe (formerly Le Chat),Pro,paid,14.99,,2026-12-31,https://mistral.ai/pricing
-mistral-ai,Mistral Vibe (formerly Le Chat),Education,paid,5.99,,2026-12-31,https://mistral.ai/pricing
-mistral-ai,Mistral Vibe (formerly Le Chat),Team,paid,24.99,,2026-12-31,https://mistral.ai/pricing
-mistral-ai,Mistral Vibe (formerly Le Chat),Enterprise,custom,,,2026-12-31,https://mistral.ai/pricing
-microsoft-copilot,Microsoft Copilot,Copilot Chat (free),free,0,,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Personal,paid,9.99,8.33,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Family,paid,12.99,10.83,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Premium,paid,19.99,16.67,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Pro,paid,99.99,,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Copilot Business,paid,25.2,21,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-microsoft-copilot,Microsoft Copilot,Microsoft 365 Copilot (Enterprise),paid,,30,2026-12-31,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-hemingway-app,Hemingway App,Hemingway Editor 3 (desktop),once,,,2026-12-31,https://hemingwayapp.com/hemingway-editor-plus
-hemingway-app,Hemingway App,Individual 5K,paid,25,8.33,2026-12-31,https://hemingwayapp.com/hemingway-editor-plus
-hemingway-app,Hemingway App,Individual 10K,paid,30,12.5,2026-12-31,https://hemingwayapp.com/hemingway-editor-plus
-hemingway-app,Hemingway App,Team 10K,paid,30,12.5,2026-12-31,https://hemingwayapp.com/hemingway-editor-plus
-hemingway-app,Hemingway App,Enterprise,custom,,,2026-12-31,https://hemingwayapp.com/hemingway-editor-plus
-luma-dream,Luma Dream Machine,Plus,paid,30,25,2026-12-31,https://lumalabs.ai/pricing
-luma-dream,Luma Dream Machine,Pro,paid,90,75,2026-12-31,https://lumalabs.ai/pricing
-luma-dream,Luma Dream Machine,Ultra,paid,300,250,2026-12-31,https://lumalabs.ai/pricing
-luma-dream,Luma Dream Machine,Team,custom,,,2026-12-31,https://lumalabs.ai/pricing
-luma-dream,Luma Dream Machine,Enterprise,custom,,,2026-12-31,https://lumalabs.ai/pricing
+chatgpt,ChatGPT,Free,free,0,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Go,paid,8,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Plus,paid,20,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Pro 100,paid,100,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Pro 200,paid,200,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Pro 500,paid,500,,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Business Standard,paid,25,20,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Business Premium,paid,125,100,2027-01-01,https://chatgpt.com/pricing
+chatgpt,ChatGPT,Enterprise,custom,,,2027-01-01,https://chatgpt.com/pricing
+claude,Claude,Free,free,0,,2027-01-01,https://claude.com/pricing
+claude,Claude,Pro,paid,20,17,2027-01-01,https://claude.com/pricing
+claude,Claude,Max,paid,100,,2027-01-01,https://claude.com/pricing
+claude,Claude,Ultra,paid,200,,2027-01-01,https://claude.com/pricing
+claude,Claude,Team Standard,paid,25,20,2027-01-01,https://claude.com/pricing
+claude,Claude,Team Premium,paid,125,100,2027-01-01,https://claude.com/pricing
+claude,Claude,Enterprise,custom,,,2027-01-01,https://claude.com/pricing
+gemini,Gemini,Free,free,0,,2027-01-01,https://gemini.google/us/subscriptions/
+gemini,Gemini,Google AI Plus,paid,4.99,,2027-01-01,https://gemini.google/us/subscriptions/
+gemini,Gemini,Google AI Pro,paid,19.99,16.67,2027-01-01,https://gemini.google/us/subscriptions/
+gemini,Gemini,Google AI Ultra 5x,paid,99.99,,2027-01-01,https://gemini.google/us/subscriptions/
+gemini,Gemini,Google AI Ultra 20x,paid,199.99,,2027-01-01,https://gemini.google/us/subscriptions/
+grok,Grok,Free,free,0,,2027-01-01,https://grok.com/pricing
+grok,Grok,Plus,paid,8,,2027-01-01,https://grok.com/pricing
+grok,Grok,Premium,paid,30,,2027-01-01,https://grok.com/pricing
+grok,Grok,Super,paid,100,,2027-01-01,https://grok.com/pricing
+grok,Grok,Ultra,paid,200,,2027-01-01,https://grok.com/pricing
+grok,Grok,Enterprise,custom,,,2027-01-01,https://grok.com/pricing
+grok,Grok,Teams,paid,30,,2027-01-01,https://grok.com/pricing
+llama,Llama,Self-Hosted (Open Weights),free,0,,2027-01-01,https://dev.meta.ai/
+cursor,Cursor,Free,free,0,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Plus,paid,8,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Premium,paid,30,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Super,paid,100,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Ultra,paid,200,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Teams,paid,30,,2027-01-01,https://grok.com/pricing
+cursor,Cursor,Enterprise,custom,,,2027-01-01,https://grok.com/pricing
+tabnine,Tabnine,Code Assistant,custom,,,2027-01-01,https://www.tricentis.com/news/tricentis-acquires-tabnine
+tabnine,Tabnine,Agentic Platform,custom,,,2027-01-01,https://www.tricentis.com/news/tricentis-acquires-tabnine
+tabnine,Tabnine,Enterprise,custom,,,2027-01-01,https://www.tricentis.com/news/tricentis-acquires-tabnine
+devin,Devin (Windsurf),Free,free,0,,2027-01-01,https://devin.ai/pricing
+devin,Devin (Windsurf),Pro,paid,20,,2027-01-01,https://devin.ai/pricing
+devin,Devin (Windsurf),Max,paid,200,,2027-01-01,https://devin.ai/pricing
+devin,Devin (Windsurf),Teams,paid,80,,2027-01-01,https://devin.ai/pricing
+devin,Devin (Windsurf),Enterprise,custom,,,2027-01-01,https://devin.ai/pricing
+midjourney,Midjourney,Basic,paid,10,8,2027-01-01,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+midjourney,Midjourney,Standard,paid,30,24,2027-01-01,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+midjourney,Midjourney,Pro,paid,60,48,2027-01-01,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+midjourney,Midjourney,Mega,paid,120,96,2027-01-01,https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+ideogram,Ideogram,Pay as you go,usage,,,2027-01-01,https://ideogram.ai/pricing
+ideogram,Ideogram,Plus,paid,20,16,2027-01-01,https://ideogram.ai/pricing
+ideogram,Ideogram,Pro,paid,60,48,2027-01-01,https://ideogram.ai/pricing
+ideogram,Ideogram,Max,paid,125,99,2027-01-01,https://ideogram.ai/pricing
+ideogram,Ideogram,Team,paid,30,24,2027-01-01,https://ideogram.ai/pricing
+ideogram,Ideogram,Enterprise,custom,,,2027-01-01,https://ideogram.ai/pricing
+flux,Flux,FLUX.2 [klein] 4B,usage,,,2027-01-01,https://bfl.ai/pricing
+flux,Flux,FLUX.2 [klein] 9B,usage,,,2027-01-01,https://bfl.ai/pricing
+flux,Flux,FLUX.2 [pro],usage,,,2027-01-01,https://bfl.ai/pricing
+flux,Flux,"FLUX 3 Video API (text/image to video, HD)",usage,,,2027-01-01,https://bfl.ai/pricing
+grammarly,Grammarly,Free,free,0,,2027-01-01,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
+grammarly,Grammarly,Pro,paid,30,12,2027-01-01,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
+grammarly,Grammarly,Enterprise,custom,,,2027-01-01,https://support.grammarly.com/hc/en-us/articles/115000090011-Grammarly-Premium-plans-and-pricing
+jasper,Jasper,Pro,paid,69,59,2027-01-01,https://www.jasper.ai/pricing
+jasper,Jasper,Business,custom,,,2027-01-01,https://www.jasper.ai/pricing
+copyai,Copy.ai,Chat,paid,29,24,2027-01-01,https://www.copy.ai/prices
+copyai,Copy.ai,Growth,paid,,1000,2027-01-01,https://www.copy.ai/prices
+copyai,Copy.ai,Expansion,paid,,2000,2027-01-01,https://www.copy.ai/prices
+copyai,Copy.ai,Scale,paid,,3000,2027-01-01,https://www.copy.ai/prices
+copyai,Copy.ai,Enterprise,custom,,,2027-01-01,https://www.copy.ai/prices
+writesonic,Writesonic,Essentials,paid,99,79,2027-01-01,https://writesonic.com/pricing
+writesonic,Writesonic,Pro,paid,249,199,2027-01-01,https://writesonic.com/pricing
+writesonic,Writesonic,Scale,paid,499,399,2027-01-01,https://writesonic.com/pricing
+writesonic,Writesonic,Enterprise,custom,,,2027-01-01,https://writesonic.com/pricing
+rytr,Rytr,Free,free,0,,2027-01-01,https://rytr.me/pricing
+rytr,Rytr,Personal,paid,19,15,2027-01-01,https://rytr.me/pricing
+rytr,Rytr,Pro,paid,49,39,2027-01-01,https://rytr.me/pricing
+quillbot,QuillBot,Free,free,0,,2027-01-01,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
+quillbot,QuillBot,Premium,paid,19.95,8.33,2027-01-01,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
+quillbot,QuillBot,Team Plan (2–10 seats),paid,,7.5,2027-01-01,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
+quillbot,QuillBot,Team Plan (11–50 seats),paid,,6.66,2027-01-01,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
+quillbot,QuillBot,Team Plan (51+ seats),paid,,5.83,2027-01-01,https://quillbot.com/blog/frequently-asked-questions/how-much-is-quillbot-premium/
+runway,Runway,Free,free,0,,2027-01-01,https://runway.com/pricing
+runway,Runway,Standard,paid,15,12,2027-01-01,https://runway.com/pricing
+runway,Runway,Pro,paid,35,28,2027-01-01,https://runway.com/pricing
+runway,Runway,Max,paid,95,76,2027-01-01,https://runway.com/pricing
+runway,Runway,Enterprise,custom,,,2027-01-01,https://runway.com/pricing
+elevenlabs,ElevenLabs,Free,free,0,,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Starter,paid,6,5,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Creator,paid,22,18.33,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Pro,paid,99,82.5,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Scale,paid,299,249.17,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Business,paid,990,825,2027-01-01,https://elevenlabs.io/pricing
+elevenlabs,ElevenLabs,Enterprise,custom,,,2027-01-01,https://elevenlabs.io/pricing
+suno,Suno,Free,free,0,,2027-01-01,https://suno.com/pricing
+suno,Suno,Pro,paid,10,8,2027-01-01,https://suno.com/pricing
+suno,Suno,Premier,paid,30,24,2027-01-01,https://suno.com/pricing
+suno,Suno,Platinum,paid,120,100,2027-01-01,https://suno.com/pricing
+udio,Udio,Free,free,0,,2027-01-01,https://www.udio.com/pricing
+udio,Udio,Standard,paid,10,,2027-01-01,https://www.udio.com/pricing
+udio,Udio,Pro,paid,30,,2027-01-01,https://www.udio.com/pricing
+descript,Descript,Free,free,0,,2027-01-01,https://www.descript.com/pricing
+descript,Descript,Hobbyist,paid,24,16,2027-01-01,https://www.descript.com/pricing
+descript,Descript,Creator,paid,35,24,2027-01-01,https://www.descript.com/pricing
+descript,Descript,Business,paid,65,50,2027-01-01,https://www.descript.com/pricing
+descript,Descript,Enterprise,custom,,,2027-01-01,https://www.descript.com/pricing
+youcom,You.com,Free,free,0,,2027-01-01,https://you.com/pricing
+youcom,You.com,Web Search API,usage,,,2027-01-01,https://you.com/pricing
+youcom,You.com,Extract API (Lite),usage,,,2027-01-01,https://you.com/pricing
+youcom,You.com,Answer API,usage,,,2027-01-01,https://you.com/pricing
+youcom,You.com,Research API (Lite),usage,,,2027-01-01,https://you.com/pricing
+youcom,You.com,Finance Research API (Deep),usage,,,2027-01-01,https://you.com/pricing
+youcom,You.com,Enterprise,custom,,,2027-01-01,https://you.com/pricing
+kagi,Kagi,Trial,free,0,,2027-01-01,https://kagi.com/pricing
+kagi,Kagi,Starter,paid,5,,2027-01-01,https://kagi.com/pricing
+kagi,Kagi,Professional,paid,10,,2027-01-01,https://kagi.com/pricing
+kagi,Kagi,Ultimate,paid,25,,2027-01-01,https://kagi.com/pricing
+kagi,Kagi,Duo,paid,14,12.6,2027-01-01,https://kagi.com/pricing
+kagi,Kagi,Family,paid,20,18,2027-01-01,https://kagi.com/pricing
+tavily,Tavily,Researcher,free,0,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Pay As You Go,usage,,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Project,paid,30,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Bootstrap,paid,100,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Startup,paid,220,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Growth,paid,500,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+tavily,Tavily,Enterprise,custom,,,2027-01-01,https://docs.tavily.com/documentation/api-credits
+deepseek,DeepSeek,Free Chat (Web & App),free,0,,2027-01-01,https://api-docs.deepseek.com/quick_start/pricing
+deepseek,DeepSeek,"API deepseek-flash (peak, cache miss)",usage,,,2027-01-01,https://api-docs.deepseek.com/quick_start/pricing
+deepseek,DeepSeek,"API deepseek-v4-pro (peak, cache miss)",usage,,,2027-01-01,https://api-docs.deepseek.com/quick_start/pricing
+lovable,Lovable,Free,free,0,,2027-01-01,https://docs.lovable.dev/introduction/subscription-plans.md
+lovable,Lovable,Pro,paid,25,20.83,2027-01-01,https://docs.lovable.dev/introduction/subscription-plans.md
+lovable,Lovable,Business,paid,50,41.67,2027-01-01,https://docs.lovable.dev/introduction/subscription-plans.md
+lovable,Lovable,Enterprise,custom,,,2027-01-01,https://docs.lovable.dev/introduction/subscription-plans.md
+mistral-ai,Mistral Vibe (formerly Le Chat),Free,free,0,,2027-01-01,https://mistral.ai/pricing
+mistral-ai,Mistral Vibe (formerly Le Chat),Pro,paid,14.99,,2027-01-01,https://mistral.ai/pricing
+mistral-ai,Mistral Vibe (formerly Le Chat),Education,paid,5.99,,2027-01-01,https://mistral.ai/pricing
+mistral-ai,Mistral Vibe (formerly Le Chat),Team,paid,24.99,,2027-01-01,https://mistral.ai/pricing
+mistral-ai,Mistral Vibe (formerly Le Chat),Enterprise,custom,,,2027-01-01,https://mistral.ai/pricing
+microsoft-copilot,Microsoft Copilot,Copilot Chat (free),free,0,,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Personal,paid,9.99,8.33,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Family,paid,12.99,10.83,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Premium,paid,19.99,16.67,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Pro,paid,99.99,,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Copilot Business,paid,25.2,21,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+microsoft-copilot,Microsoft Copilot,Microsoft 365 Copilot (Enterprise),paid,,30,2027-01-01,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+hemingway-app,Hemingway App,Hemingway Editor 3 (desktop),once,,,2027-01-01,https://hemingwayapp.com/hemingway-editor-plus
+hemingway-app,Hemingway App,Individual 5K,paid,25,8.33,2027-01-01,https://hemingwayapp.com/hemingway-editor-plus
+hemingway-app,Hemingway App,Individual 10K,paid,30,12.5,2027-01-01,https://hemingwayapp.com/hemingway-editor-plus
+hemingway-app,Hemingway App,Team 10K,paid,30,12.5,2027-01-01,https://hemingwayapp.com/hemingway-editor-plus
+hemingway-app,Hemingway App,Enterprise,custom,,,2027-01-01,https://hemingwayapp.com/hemingway-editor-plus
+luma-dream,Luma Dream Machine,Plus,paid,30,25,2027-01-01,https://lumalabs.ai/pricing
+luma-dream,Luma Dream Machine,Pro,paid,90,75,2027-01-01,https://lumalabs.ai/pricing
+luma-dream,Luma Dream Machine,Ultra,paid,300,250,2027-01-01,https://lumalabs.ai/pricing
+luma-dream,Luma Dream Machine,Team,custom,,,2027-01-01,https://lumalabs.ai/pricing
+luma-dream,Luma Dream Machine,Enterprise,custom,,,2027-01-01,https://lumalabs.ai/pricing
 meshy,Meshy,Free,free,0,,2026-12-07,https://www.meshy.ai/pricing
 meshy,Meshy,Pro,paid,20,16,2026-12-07,https://www.meshy.ai/pricing
 meshy,Meshy,Premium,paid,40,32,2026-12-07,https://www.meshy.ai/pricing
 meshy,Meshy,Ultra,paid,100,80,2026-12-07,https://www.meshy.ai/pricing
 meshy,Meshy,Studio,paid,70,,2026-12-07,https://www.meshy.ai/pricing
 meshy,Meshy,Enterprise,custom,,,2026-12-07,https://www.meshy.ai/pricing
-convai,Convai,Free,free,0,,2026-12-31,https://convai.com/pricing
-convai,Convai,Indie Dev,paid,29,,2026-12-31,https://convai.com/pricing
-convai,Convai,Professional,paid,99,,2026-12-31,https://convai.com/pricing
-convai,Convai,Scale,paid,499,,2026-12-31,https://convai.com/pricing
-convai,Convai,Business,paid,1199,,2026-12-31,https://convai.com/pricing
-convai,Convai,Enterprise,custom,,,2026-12-31,https://convai.com/pricing
-scenario,Scenario,Free,free,0,,2026-12-31,https://help.scenario.com/articles/4276871610-pricing-plans
-scenario,Scenario,Starter,paid,15,10,2026-12-31,https://help.scenario.com/articles/4276871610-pricing-plans
-scenario,Scenario,Pro,paid,45,30,2026-12-31,https://help.scenario.com/articles/4276871610-pricing-plans
-scenario,Scenario,Max,paid,75,50,2026-12-31,https://help.scenario.com/articles/4276871610-pricing-plans
-scenario,Scenario,Enterprise,custom,,,2026-12-31,https://help.scenario.com/articles/4276871610-pricing-plans
-eklipse,Eklipse,Premium,paid,24.99,15,2026-12-31,https://eklipse.gg/help/how-much-does-eklipse-premium-cost/
-eklipse,Eklipse,Premium Pro,paid,39.99,25,2026-12-31,https://eklipse.gg/help/how-much-does-eklipse-premium-cost/
-cohere-command,Cohere Command,Trial,free,0,,2026-12-31,https://cohere.com/pricing
-cohere-command,Cohere Command,"Production (pay-as-you-go), Aya Expanse 8B and 32B",usage,,,2026-12-31,https://cohere.com/pricing
-cohere-command,Cohere Command,Enterprise,custom,,,2026-12-31,https://cohere.com/pricing
-poe,Poe,Free,free,0,,2026-12-31,https://poe.com/subscription_plans
-poe,Poe,Starter,paid,4.99,4.17,2026-12-31,https://poe.com/subscription_plans
-poe,Poe,Premium,paid,19.99,16.67,2026-12-31,https://poe.com/subscription_plans
-poe,Poe,Premium Plus,paid,49.99,41.67,2026-12-31,https://poe.com/subscription_plans
-poe,Poe,Pro,paid,99.99,83.33,2026-12-31,https://poe.com/subscription_plans
-poe,Poe,Pro Max,paid,249.99,208.33,2026-12-31,https://poe.com/subscription_plans
-huggingchat,HuggingChat,Free,free,0,,2026-12-31,https://huggingface.co/pricing
-huggingchat,HuggingChat,Hugging Face PRO,paid,9,,2026-12-31,https://huggingface.co/pricing
-huggingchat,HuggingChat,Team,paid,20,,2026-12-31,https://huggingface.co/pricing
-huggingchat,HuggingChat,Enterprise,paid,500,,2026-12-31,https://huggingface.co/pricing
+convai,Convai,Free,free,0,,2027-01-01,https://convai.com/pricing
+convai,Convai,Indie Dev,paid,29,,2027-01-01,https://convai.com/pricing
+convai,Convai,Professional,paid,99,,2027-01-01,https://convai.com/pricing
+convai,Convai,Scale,paid,499,,2027-01-01,https://convai.com/pricing
+convai,Convai,Business,paid,1199,,2027-01-01,https://convai.com/pricing
+convai,Convai,Enterprise,custom,,,2027-01-01,https://convai.com/pricing
+scenario,Scenario,Free,free,0,,2027-01-01,https://help.scenario.com/articles/4276871610-pricing-plans
+scenario,Scenario,Starter,paid,15,10,2027-01-01,https://help.scenario.com/articles/4276871610-pricing-plans
+scenario,Scenario,Pro,paid,45,30,2027-01-01,https://help.scenario.com/articles/4276871610-pricing-plans
+scenario,Scenario,Max,paid,75,50,2027-01-01,https://help.scenario.com/articles/4276871610-pricing-plans
+scenario,Scenario,Enterprise,custom,,,2027-01-01,https://help.scenario.com/articles/4276871610-pricing-plans
+eklipse,Eklipse,Premium,paid,24.99,15,2027-01-01,https://eklipse.gg/help/how-much-does-eklipse-premium-cost/
+eklipse,Eklipse,Premium Pro,paid,39.99,25,2027-01-01,https://eklipse.gg/help/how-much-does-eklipse-premium-cost/
+cohere-command,Cohere Command,Trial,free,0,,2027-01-01,https://cohere.com/pricing
+cohere-command,Cohere Command,"Production (pay-as-you-go), Aya Expanse 8B and 32B",usage,,,2027-01-01,https://cohere.com/pricing
+cohere-command,Cohere Command,Enterprise,custom,,,2027-01-01,https://cohere.com/pricing
+poe,Poe,Free,free,0,,2027-01-01,https://poe.com/subscription_plans
+poe,Poe,Starter,paid,4.99,4.17,2027-01-01,https://poe.com/subscription_plans
+poe,Poe,Premium,paid,19.99,16.67,2027-01-01,https://poe.com/subscription_plans
+poe,Poe,Premium Plus,paid,49.99,41.67,2027-01-01,https://poe.com/subscription_plans
+poe,Poe,Pro,paid,99.99,83.33,2027-01-01,https://poe.com/subscription_plans
+poe,Poe,Pro Max,paid,249.99,208.33,2027-01-01,https://poe.com/subscription_plans
+huggingchat,HuggingChat,Free,free,0,,2027-01-01,https://huggingface.co/pricing
+huggingchat,HuggingChat,Hugging Face PRO,paid,9,,2027-01-01,https://huggingface.co/pricing
+huggingchat,HuggingChat,Team,paid,20,,2027-01-01,https://huggingface.co/pricing
+huggingchat,HuggingChat,Enterprise,paid,500,,2027-01-01,https://huggingface.co/pricing
 pi,Pi,Free,free,0,,2026-12-07,
 pi,Pi,Enterprise,custom,,,2026-12-07,
-characterai,Character.AI,Free,free,0,,2026-12-31,https://character.ai/subscription/plus/pricing
-characterai,Character.AI,(c.ai) lite,paid,4.99,,2026-12-31,https://character.ai/subscription/plus/pricing
-characterai,Character.AI,c.ai+,paid,9.99,7.92,2026-12-31,https://character.ai/subscription/plus/pricing
-kimi,Kimi,Free,free,0,,2026-12-31,https://www.kimi.ai/help/membership/membership-pricing
-kimi,Kimi,Plus,paid,19,15,2026-12-31,https://www.kimi.ai/help/membership/membership-pricing
-kimi,Kimi,Pro,paid,39,31,2026-12-31,https://www.kimi.ai/help/membership/membership-pricing
-kimi,Kimi,Max,paid,99,79,2026-12-31,https://www.kimi.ai/help/membership/membership-pricing
-kimi,Kimi,Ultra,paid,199,159,2026-12-31,https://www.kimi.ai/help/membership/membership-pricing
-github-copilot,GitHub Copilot,Free,free,0,,2026-12-31,https://github.com/features/copilot/plans
-github-copilot,GitHub Copilot,Pro,paid,10,,2026-12-31,https://github.com/features/copilot/plans
-github-copilot,GitHub Copilot,Pro+,paid,39,,2026-12-31,https://github.com/features/copilot/plans
-github-copilot,GitHub Copilot,Max,paid,100,,2026-12-31,https://github.com/features/copilot/plans
-github-copilot,GitHub Copilot,Business,paid,19,,2026-12-31,https://github.com/features/copilot/plans
-github-copilot,GitHub Copilot,Enterprise,paid,39,,2026-12-31,https://github.com/features/copilot/plans
-replit-ai,Replit AI,Starter,free,0,,2026-12-31,https://replit.com/pricing
-replit-ai,Replit AI,Core,paid,20,18,2026-12-31,https://replit.com/pricing
-replit-ai,Replit AI,Pro,paid,100,90,2026-12-31,https://replit.com/pricing
-replit-ai,Replit AI,Enterprise,custom,,,2026-12-31,https://replit.com/pricing
-boltnew,Bolt.new,Free,free,0,,2026-12-31,https://bolt.new/pricing
-boltnew,Bolt.new,Pro,paid,25,18,2026-12-31,https://bolt.new/pricing
-boltnew,Bolt.new,Teams,paid,30,27,2026-12-31,https://bolt.new/pricing
-boltnew,Bolt.new,Enterprise,custom,,,2026-12-31,https://bolt.new/pricing
-v0,v0,Free,free,0,,2026-12-31,https://v0.app/pricing
-v0,v0,Plus,paid,30,,2026-12-31,https://v0.app/pricing
-v0,v0,Business,paid,100,,2026-12-31,https://v0.app/pricing
-v0,v0,Enterprise,custom,,,2026-12-31,https://v0.app/pricing
-jetbrains-ai,JetBrains AI,AI Free,free,0,,2026-12-31,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
-jetbrains-ai,JetBrains AI,AI Pro,paid,10,8.33,2026-12-31,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
-jetbrains-ai,JetBrains AI,AI Ultimate,paid,30,25,2026-12-31,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
-jetbrains-ai,JetBrains AI,AI Enterprise,custom,,,2026-12-31,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
-zed-ai,Zed AI,Personal,free,0,,2026-12-31,https://zed.dev/pricing
-zed-ai,Zed AI,Student,free,0,,2026-12-31,https://zed.dev/pricing
-zed-ai,Zed AI,Pro,paid,10,,2026-12-31,https://zed.dev/pricing
-zed-ai,Zed AI,Business,paid,30,,2026-12-31,https://zed.dev/pricing
-stable-diffusion,Stable Diffusion,Self-Hosted (Open Source),free,0,,2026-12-31,https://docs.stability.ai/pricing
-stable-diffusion,Stable Diffusion,Stability AI API,usage,,,2026-12-31,https://docs.stability.ai/pricing
-stable-diffusion,Stable Diffusion,Enterprise,custom,,,2026-12-31,https://docs.stability.ai/pricing
-adobe-firefly,Adobe Firefly,Free,free,0,,2026-12-31,https://www.adobe.com/products/firefly/plans.html
-adobe-firefly,Adobe Firefly,Standard,paid,9.99,8.49,2026-12-31,https://www.adobe.com/products/firefly/plans.html
-adobe-firefly,Adobe Firefly,Pro,paid,19.99,16.99,2026-12-31,https://www.adobe.com/products/firefly/plans.html
-adobe-firefly,Adobe Firefly,Pro Plus,paid,49.99,41.99,2026-12-31,https://www.adobe.com/products/firefly/plans.html
+characterai,Character.AI,Free,free,0,,2027-01-01,https://character.ai/subscription/plus/pricing
+characterai,Character.AI,(c.ai) lite,paid,4.99,,2027-01-01,https://character.ai/subscription/plus/pricing
+characterai,Character.AI,c.ai+,paid,9.99,7.92,2027-01-01,https://character.ai/subscription/plus/pricing
+kimi,Kimi,Free,free,0,,2027-01-01,https://www.kimi.ai/help/membership/membership-pricing
+kimi,Kimi,Plus,paid,19,15,2027-01-01,https://www.kimi.ai/help/membership/membership-pricing
+kimi,Kimi,Pro,paid,39,31,2027-01-01,https://www.kimi.ai/help/membership/membership-pricing
+kimi,Kimi,Max,paid,99,79,2027-01-01,https://www.kimi.ai/help/membership/membership-pricing
+kimi,Kimi,Ultra,paid,199,159,2027-01-01,https://www.kimi.ai/help/membership/membership-pricing
+github-copilot,GitHub Copilot,Free,free,0,,2027-01-01,https://github.com/features/copilot/plans
+github-copilot,GitHub Copilot,Pro,paid,10,,2027-01-01,https://github.com/features/copilot/plans
+github-copilot,GitHub Copilot,Pro+,paid,39,,2027-01-01,https://github.com/features/copilot/plans
+github-copilot,GitHub Copilot,Max,paid,100,,2027-01-01,https://github.com/features/copilot/plans
+github-copilot,GitHub Copilot,Business,paid,19,,2027-01-01,https://github.com/features/copilot/plans
+github-copilot,GitHub Copilot,Enterprise,paid,39,,2027-01-01,https://github.com/features/copilot/plans
+replit-ai,Replit AI,Starter,free,0,,2027-01-01,https://replit.com/pricing
+replit-ai,Replit AI,Core,paid,20,18,2027-01-01,https://replit.com/pricing
+replit-ai,Replit AI,Pro,paid,100,90,2027-01-01,https://replit.com/pricing
+replit-ai,Replit AI,Enterprise,custom,,,2027-01-01,https://replit.com/pricing
+boltnew,Bolt.new,Free,free,0,,2027-01-01,https://bolt.new/pricing
+boltnew,Bolt.new,Pro,paid,25,18,2027-01-01,https://bolt.new/pricing
+boltnew,Bolt.new,Teams,paid,30,27,2027-01-01,https://bolt.new/pricing
+boltnew,Bolt.new,Enterprise,custom,,,2027-01-01,https://bolt.new/pricing
+v0,v0,Free,free,0,,2027-01-01,https://v0.app/pricing
+v0,v0,Plus,paid,30,,2027-01-01,https://v0.app/pricing
+v0,v0,Business,paid,100,,2027-01-01,https://v0.app/pricing
+v0,v0,Enterprise,custom,,,2027-01-01,https://v0.app/pricing
+jetbrains-ai,JetBrains AI,AI Free,free,0,,2027-01-01,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
+jetbrains-ai,JetBrains AI,AI Pro,paid,10,8.33,2027-01-01,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
+jetbrains-ai,JetBrains AI,AI Ultimate,paid,30,25,2027-01-01,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
+jetbrains-ai,JetBrains AI,AI Enterprise,custom,,,2027-01-01,https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html
+zed-ai,Zed AI,Personal,free,0,,2027-01-01,https://zed.dev/pricing
+zed-ai,Zed AI,Student,free,0,,2027-01-01,https://zed.dev/pricing
+zed-ai,Zed AI,Pro,paid,10,,2027-01-01,https://zed.dev/pricing
+zed-ai,Zed AI,Business,paid,30,,2027-01-01,https://zed.dev/pricing
+stable-diffusion,Stable Diffusion,Self-Hosted (Open Source),free,0,,2027-01-01,https://docs.stability.ai/pricing
+stable-diffusion,Stable Diffusion,Stability AI API,usage,,,2027-01-01,https://docs.stability.ai/pricing
+stable-diffusion,Stable Diffusion,Enterprise,custom,,,2027-01-01,https://docs.stability.ai/pricing
+adobe-firefly,Adobe Firefly,Free,free,0,,2027-01-01,https://www.adobe.com/products/firefly/plans.html
+adobe-firefly,Adobe Firefly,Standard,paid,9.99,8.49,2027-01-01,https://www.adobe.com/products/firefly/plans.html
+adobe-firefly,Adobe Firefly,Pro,paid,19.99,16.99,2027-01-01,https://www.adobe.com/products/firefly/plans.html
+adobe-firefly,Adobe Firefly,Pro Plus,paid,49.99,41.99,2027-01-01,https://www.adobe.com/products/firefly/plans.html
 leonardo-ai,Leonardo AI,Free,free,0,,2026-11-23,https://leonardo.ai/pricing
 leonardo-ai,Leonardo AI,Essential,paid,12,,2026-11-23,https://leonardo.ai/pricing
 leonardo-ai,Leonardo AI,Premium,paid,30,,2026-11-23,https://leonardo.ai/pricing
 leonardo-ai,Leonardo AI,Ultimate,paid,60,,2026-11-23,https://leonardo.ai/pricing
 leonardo-ai,Leonardo AI,Team Starter,paid,72,,2026-11-23,https://leonardo.ai/pricing
 leonardo-ai,Leonardo AI,Team Growth,paid,144,,2026-11-23,https://leonardo.ai/pricing
-canva-ai,Canva AI,Free,free,0,,2026-12-31,https://www.canva.com/pricing/
-canva-ai,Canva AI,Pro,paid,18,12,2026-12-31,https://www.canva.com/pricing/
-canva-ai,Canva AI,Business,paid,25,20.83,2026-12-31,https://www.canva.com/pricing/
-canva-ai,Canva AI,Enterprise,custom,,,2026-12-31,https://www.canva.com/pricing/
-recraft,Recraft,Free,free,0,,2026-12-31,https://www.recraft.ai/docs/plans-and-billing/paid-plans
-recraft,Recraft,Basic,paid,12,10,2026-12-31,https://www.recraft.ai/docs/plans-and-billing/paid-plans
-recraft,Recraft,Pro,paid,20,16,2026-12-31,https://www.recraft.ai/docs/plans-and-billing/paid-plans
-recraft,Recraft,Teams,paid,22,18,2026-12-31,https://www.recraft.ai/docs/plans-and-billing/paid-plans
-playground-ai,Playground AI,Free,free,0,,2026-12-31,https://playgroundai.com/design/pricing
-playground-ai,Playground AI,Pro,paid,15,12,2026-12-31,https://playgroundai.com/design/pricing
-playground-ai,Playground AI,Pro Plus,paid,45,36,2026-12-31,https://playgroundai.com/design/pricing
-freepik-ai,Magnific (Freepik),Premium,paid,20,14.5,2026-12-31,https://www.magnific.com/pricing
-freepik-ai,Magnific (Freepik),Premium Plus,paid,45,33.75,2026-12-31,https://www.magnific.com/pricing
-freepik-ai,Magnific (Freepik),Pro,paid,110,82.5,2026-12-31,https://www.magnific.com/pricing
-freepik-ai,Magnific (Freepik),Enterprise,custom,,,2026-12-31,https://www.magnific.com/pricing
-notion-ai,Notion AI,Free,free,0,,2026-12-31,https://www.notion.com/pricing
-notion-ai,Notion AI,Plus,paid,12,10,2026-12-31,https://www.notion.com/pricing
-notion-ai,Notion AI,Business,paid,24,20,2026-12-31,https://www.notion.com/pricing
-notion-ai,Notion AI,Enterprise,custom,,,2026-12-31,https://www.notion.com/pricing
-wordtune,Wordtune,Basic,free,0,,2026-12-31,https://www.wordtune.com/plans
-wordtune,Wordtune,Advanced,paid,6.99,4.89,2026-12-31,https://www.wordtune.com/plans
-wordtune,Wordtune,Unlimited,paid,9.99,6.99,2026-12-31,https://www.wordtune.com/plans
-hyperwrite,HyperWrite,Free,free,0,,2026-12-31,https://www.hyperwriteai.com/pricing
-hyperwrite,HyperWrite,Premium,paid,19.99,16,2026-12-31,https://www.hyperwriteai.com/pricing
-hyperwrite,HyperWrite,Ultra,paid,44.99,29,2026-12-31,https://www.hyperwriteai.com/pricing
-sudowrite,Sudowrite,Hobby & Student,paid,19,10,2026-12-31,https://sudowrite.com/pricing
-sudowrite,Sudowrite,Professional,paid,29,22,2026-12-31,https://sudowrite.com/pricing
-sudowrite,Sudowrite,Max,paid,100,75,2026-12-31,https://sudowrite.com/pricing
-kling-ai,Kling AI,Basic,free,0,,2026-12-31,https://kling.ai/app/membership/membership-plan
-kling-ai,Kling AI,Standard,paid,8.8,,2026-12-31,https://kling.ai/app/membership/membership-plan
-kling-ai,Kling AI,Pro,paid,32.56,,2026-12-31,https://kling.ai/app/membership/membership-plan
-kling-ai,Kling AI,Premier,paid,181.99,,2026-12-31,https://kling.ai/app/membership/membership-plan
-kling-ai,Kling AI,Ultra+,paid,544.99,,2026-12-31,https://kling.ai/app/membership/membership-plan
-pika-labs,Pika,Free,free,0,,2026-12-31,https://pika.art/pricing
-pika-labs,Pika,Starter,paid,10,8,2026-12-31,https://pika.art/pricing
-pika-labs,Pika,Creator,paid,35,28,2026-12-31,https://pika.art/pricing
-pika-labs,Pika,Fancy,paid,95,76,2026-12-31,https://pika.art/pricing
-pika-labs,Pika,Enterprise,custom,,,2026-12-31,https://pika.art/pricing
-otterai,Otter.ai,Basic,free,0,,2026-12-31,https://otter.ai/pricing
-otterai,Otter.ai,Pro,paid,16.99,8.33,2026-12-31,https://otter.ai/pricing
-otterai,Otter.ai,Business,paid,30,19.99,2026-12-31,https://otter.ai/pricing
-otterai,Otter.ai,Enterprise,custom,,,2026-12-31,https://otter.ai/pricing
-heygen,HeyGen,Free,free,0,,2026-12-31,https://www.heygen.com/pricing
-heygen,HeyGen,Creator,paid,29,24,2026-12-31,https://www.heygen.com/pricing
-heygen,HeyGen,Pro,paid,49,,2026-12-31,https://www.heygen.com/pricing
-heygen,HeyGen,Business,paid,149,,2026-12-31,https://www.heygen.com/pricing
-heygen,HeyGen,Enterprise,custom,,,2026-12-31,https://www.heygen.com/pricing
-synthesia,Synthesia,Basic,free,0,,2026-12-31,https://www.synthesia.io/pricing
-synthesia,Synthesia,Starter,paid,19,14,2026-12-31,https://www.synthesia.io/pricing
-synthesia,Synthesia,Pro,paid,89,59,2026-12-31,https://www.synthesia.io/pricing
-synthesia,Synthesia,Enterprise,custom,,,2026-12-31,https://www.synthesia.io/pricing
-murfai,Murf.ai,Free,free,0,,2026-12-31,https://murf.ai/pricing
-murfai,Murf.ai,Creator,paid,29,19,2026-12-31,https://murf.ai/pricing
-murfai,Murf.ai,Business,paid,99,66,2026-12-31,https://murf.ai/pricing
-murfai,Murf.ai,Enterprise,custom,,,2026-12-31,https://murf.ai/pricing
-veedio,VEED,Free,free,0,,2026-12-31,https://www.veed.io/pricing
-veedio,VEED,Creator,paid,25,13,2026-12-31,https://www.veed.io/pricing
-veedio,VEED,Pro,paid,45,23,2026-12-31,https://www.veed.io/pricing
-veedio,VEED,Enterprise,custom,,,2026-12-31,https://www.veed.io/pricing
-invideo-ai,Invideo AI,Free,free,0,,2026-12-31,https://invideo.io/pricing/
-invideo-ai,Invideo AI,Starter,paid,20,10,2026-12-31,https://invideo.io/pricing/
-invideo-ai,Invideo AI,Plus,paid,60,30,2026-12-31,https://invideo.io/pricing/
-invideo-ai,Invideo AI,Max,paid,150,,2026-12-31,https://invideo.io/pricing/
-perplexity-ai,Perplexity,Free,free,0,,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-perplexity-ai,Perplexity,Pro,paid,20,16.67,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-perplexity-ai,Perplexity,Education Pro,paid,10,,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-perplexity-ai,Perplexity,Max,paid,200,166.67,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-perplexity-ai,Perplexity,Enterprise Pro,paid,40,33.33,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-perplexity-ai,Perplexity,Enterprise Max,paid,325,270.83,2026-12-31,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
-exa-ai,Exa AI,Starter (Free),free,0,,2026-12-31,https://exa.ai/pricing
-exa-ai,Exa AI,Developer (Pay as You Go),usage,,,2026-12-31,https://exa.ai/pricing
-exa-ai,Exa AI,Growth,paid,1000,833.33,2026-12-31,https://exa.ai/pricing
-exa-ai,Exa AI,Enterprise,custom,,,2026-12-31,https://exa.ai/pricing
-elicit,Elicit,Basic,free,0,,2026-12-31,https://elicit.com/pricing
-elicit,Elicit,Pro,paid,75,49,2026-12-31,https://elicit.com/pricing
-elicit,Elicit,Scale,paid,375,229,2026-12-31,https://elicit.com/pricing
-elicit,Elicit,Enterprise,custom,,,2026-12-31,https://elicit.com/pricing
-consensus,Consensus,Free,free,0,,2026-12-31,https://consensus.app/pricing/
-consensus,Consensus,Pro,paid,20,12,2026-12-31,https://consensus.app/pricing/
-consensus,Consensus,Deep,paid,65,45,2026-12-31,https://consensus.app/pricing/
-consensus,Consensus,Teams,paid,30,20,2026-12-31,https://consensus.app/pricing/
-consensus,Consensus,Enterprise,custom,,,2026-12-31,https://consensus.app/pricing/
-genspark,GenSpark,Free,free,0,,2026-12-31,https://www.genspark.ai/helpcenter/membership-plans
-genspark,GenSpark,Plus,paid,24.99,19.99,2026-12-31,https://www.genspark.ai/helpcenter/membership-plans
-genspark,GenSpark,Pro,paid,249.99,199.99,2026-12-31,https://www.genspark.ai/helpcenter/membership-plans
-genspark,GenSpark,Team,paid,40,35,2026-12-31,https://www.genspark.ai/helpcenter/membership-plans
-genspark,GenSpark,Enterprise,custom,,,2026-12-31,https://www.genspark.ai/helpcenter/membership-plans
-iaskai,iAsk.ai,iAsk Free,free,0,,2026-12-31,https://iask.ai/students
-iaskai,iAsk.ai,iAsk Pro,paid,9.99,,2026-12-31,https://iask.ai/students
-iaskai,iAsk.ai,API – Basic,usage,,,2026-12-31,https://iask.ai/students
-iaskai,iAsk.ai,API – Regular,usage,,,2026-12-31,https://iask.ai/students
-iaskai,iAsk.ai,API – Advanced,usage,,,2026-12-31,https://iask.ai/students
-inworld-ai,Inworld AI,On-Demand,free,0,,2026-12-31,https://docs.inworld.ai/portal/billing
-inworld-ai,Inworld AI,Creator,paid,25,,2026-12-31,https://docs.inworld.ai/portal/billing
-inworld-ai,Inworld AI,Builder,paid,100,,2026-12-31,https://docs.inworld.ai/portal/billing
-inworld-ai,Inworld AI,Developer,paid,300,,2026-12-31,https://docs.inworld.ai/portal/billing
-inworld-ai,Inworld AI,Growth,paid,1500,,2026-12-31,https://docs.inworld.ai/portal/billing
-inworld-ai,Inworld AI,Enterprise,custom,,,2026-12-31,https://docs.inworld.ai/portal/billing
+canva-ai,Canva AI,Free,free,0,,2027-01-01,https://www.canva.com/pricing/
+canva-ai,Canva AI,Pro,paid,18,12,2027-01-01,https://www.canva.com/pricing/
+canva-ai,Canva AI,Business,paid,25,20.83,2027-01-01,https://www.canva.com/pricing/
+canva-ai,Canva AI,Enterprise,custom,,,2027-01-01,https://www.canva.com/pricing/
+recraft,Recraft,Free,free,0,,2027-01-01,https://www.recraft.ai/docs/plans-and-billing/paid-plans
+recraft,Recraft,Basic,paid,12,10,2027-01-01,https://www.recraft.ai/docs/plans-and-billing/paid-plans
+recraft,Recraft,Pro,paid,20,16,2027-01-01,https://www.recraft.ai/docs/plans-and-billing/paid-plans
+recraft,Recraft,Teams,paid,22,18,2027-01-01,https://www.recraft.ai/docs/plans-and-billing/paid-plans
+playground-ai,Playground AI,Free,free,0,,2027-01-01,https://playgroundai.com/design/pricing
+playground-ai,Playground AI,Pro,paid,15,12,2027-01-01,https://playgroundai.com/design/pricing
+playground-ai,Playground AI,Pro Plus,paid,45,36,2027-01-01,https://playgroundai.com/design/pricing
+freepik-ai,Magnific (Freepik),Premium,paid,20,14.5,2027-01-01,https://www.magnific.com/pricing
+freepik-ai,Magnific (Freepik),Premium Plus,paid,45,33.75,2027-01-01,https://www.magnific.com/pricing
+freepik-ai,Magnific (Freepik),Pro,paid,110,82.5,2027-01-01,https://www.magnific.com/pricing
+freepik-ai,Magnific (Freepik),Enterprise,custom,,,2027-01-01,https://www.magnific.com/pricing
+notion-ai,Notion AI,Free,free,0,,2027-01-01,https://www.notion.com/pricing
+notion-ai,Notion AI,Plus,paid,12,10,2027-01-01,https://www.notion.com/pricing
+notion-ai,Notion AI,Business,paid,24,20,2027-01-01,https://www.notion.com/pricing
+notion-ai,Notion AI,Enterprise,custom,,,2027-01-01,https://www.notion.com/pricing
+wordtune,Wordtune,Basic,free,0,,2027-01-01,https://www.wordtune.com/plans
+wordtune,Wordtune,Advanced,paid,6.99,4.89,2027-01-01,https://www.wordtune.com/plans
+wordtune,Wordtune,Unlimited,paid,9.99,6.99,2027-01-01,https://www.wordtune.com/plans
+hyperwrite,HyperWrite,Free,free,0,,2027-01-01,https://www.hyperwriteai.com/pricing
+hyperwrite,HyperWrite,Premium,paid,19.99,16,2027-01-01,https://www.hyperwriteai.com/pricing
+hyperwrite,HyperWrite,Ultra,paid,44.99,29,2027-01-01,https://www.hyperwriteai.com/pricing
+sudowrite,Sudowrite,Hobby & Student,paid,19,10,2027-01-01,https://sudowrite.com/pricing
+sudowrite,Sudowrite,Professional,paid,29,22,2027-01-01,https://sudowrite.com/pricing
+sudowrite,Sudowrite,Max,paid,100,75,2027-01-01,https://sudowrite.com/pricing
+kling-ai,Kling AI,Basic,free,0,,2027-01-01,https://kling.ai/app/membership/membership-plan
+kling-ai,Kling AI,Standard,paid,8.8,,2027-01-01,https://kling.ai/app/membership/membership-plan
+kling-ai,Kling AI,Pro,paid,32.56,,2027-01-01,https://kling.ai/app/membership/membership-plan
+kling-ai,Kling AI,Premier,paid,181.99,,2027-01-01,https://kling.ai/app/membership/membership-plan
+kling-ai,Kling AI,Ultra+,paid,544.99,,2027-01-01,https://kling.ai/app/membership/membership-plan
+pika-labs,Pika,Free,free,0,,2027-01-01,https://pika.art/pricing
+pika-labs,Pika,Starter,paid,10,8,2027-01-01,https://pika.art/pricing
+pika-labs,Pika,Creator,paid,35,28,2027-01-01,https://pika.art/pricing
+pika-labs,Pika,Fancy,paid,95,76,2027-01-01,https://pika.art/pricing
+pika-labs,Pika,Enterprise,custom,,,2027-01-01,https://pika.art/pricing
+otterai,Otter.ai,Basic,free,0,,2027-01-01,https://otter.ai/pricing
+otterai,Otter.ai,Pro,paid,16.99,8.33,2027-01-01,https://otter.ai/pricing
+otterai,Otter.ai,Business,paid,30,19.99,2027-01-01,https://otter.ai/pricing
+otterai,Otter.ai,Enterprise,custom,,,2027-01-01,https://otter.ai/pricing
+heygen,HeyGen,Free,free,0,,2027-01-01,https://www.heygen.com/pricing
+heygen,HeyGen,Creator,paid,29,24,2027-01-01,https://www.heygen.com/pricing
+heygen,HeyGen,Pro,paid,49,,2027-01-01,https://www.heygen.com/pricing
+heygen,HeyGen,Business,paid,149,,2027-01-01,https://www.heygen.com/pricing
+heygen,HeyGen,Enterprise,custom,,,2027-01-01,https://www.heygen.com/pricing
+synthesia,Synthesia,Basic,free,0,,2027-01-01,https://www.synthesia.io/pricing
+synthesia,Synthesia,Starter,paid,19,14,2027-01-01,https://www.synthesia.io/pricing
+synthesia,Synthesia,Pro,paid,89,59,2027-01-01,https://www.synthesia.io/pricing
+synthesia,Synthesia,Enterprise,custom,,,2027-01-01,https://www.synthesia.io/pricing
+murfai,Murf.ai,Free,free,0,,2027-01-01,https://murf.ai/pricing
+murfai,Murf.ai,Creator,paid,29,19,2027-01-01,https://murf.ai/pricing
+murfai,Murf.ai,Business,paid,99,66,2027-01-01,https://murf.ai/pricing
+murfai,Murf.ai,Enterprise,custom,,,2027-01-01,https://murf.ai/pricing
+veedio,VEED,Free,free,0,,2027-01-01,https://www.veed.io/pricing
+veedio,VEED,Creator,paid,25,13,2027-01-01,https://www.veed.io/pricing
+veedio,VEED,Pro,paid,45,23,2027-01-01,https://www.veed.io/pricing
+veedio,VEED,Enterprise,custom,,,2027-01-01,https://www.veed.io/pricing
+invideo-ai,Invideo AI,Free,free,0,,2027-01-01,https://invideo.io/pricing/
+invideo-ai,Invideo AI,Starter,paid,20,10,2027-01-01,https://invideo.io/pricing/
+invideo-ai,Invideo AI,Plus,paid,60,30,2027-01-01,https://invideo.io/pricing/
+invideo-ai,Invideo AI,Max,paid,150,,2027-01-01,https://invideo.io/pricing/
+perplexity-ai,Perplexity,Free,free,0,,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+perplexity-ai,Perplexity,Pro,paid,20,16.67,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+perplexity-ai,Perplexity,Education Pro,paid,10,,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+perplexity-ai,Perplexity,Max,paid,200,166.67,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+perplexity-ai,Perplexity,Enterprise Pro,paid,40,33.33,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+perplexity-ai,Perplexity,Enterprise Max,paid,325,270.83,2027-01-01,https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack
+exa-ai,Exa AI,Starter (Free),free,0,,2027-01-01,https://exa.ai/pricing
+exa-ai,Exa AI,Developer (Pay as You Go),usage,,,2027-01-01,https://exa.ai/pricing
+exa-ai,Exa AI,Growth,paid,1000,833.33,2027-01-01,https://exa.ai/pricing
+exa-ai,Exa AI,Enterprise,custom,,,2027-01-01,https://exa.ai/pricing
+elicit,Elicit,Basic,free,0,,2027-01-01,https://elicit.com/pricing
+elicit,Elicit,Pro,paid,75,49,2027-01-01,https://elicit.com/pricing
+elicit,Elicit,Scale,paid,375,229,2027-01-01,https://elicit.com/pricing
+elicit,Elicit,Enterprise,custom,,,2027-01-01,https://elicit.com/pricing
+consensus,Consensus,Free,free,0,,2027-01-01,https://consensus.app/pricing/
+consensus,Consensus,Pro,paid,20,12,2027-01-01,https://consensus.app/pricing/
+consensus,Consensus,Deep,paid,65,45,2027-01-01,https://consensus.app/pricing/
+consensus,Consensus,Teams,paid,30,20,2027-01-01,https://consensus.app/pricing/
+consensus,Consensus,Enterprise,custom,,,2027-01-01,https://consensus.app/pricing/
+genspark,GenSpark,Free,free,0,,2027-01-01,https://www.genspark.ai/helpcenter/membership-plans
+genspark,GenSpark,Plus,paid,24.99,19.99,2027-01-01,https://www.genspark.ai/helpcenter/membership-plans
+genspark,GenSpark,Pro,paid,249.99,199.99,2027-01-01,https://www.genspark.ai/helpcenter/membership-plans
+genspark,GenSpark,Team,paid,40,35,2027-01-01,https://www.genspark.ai/helpcenter/membership-plans
+genspark,GenSpark,Enterprise,custom,,,2027-01-01,https://www.genspark.ai/helpcenter/membership-plans
+iaskai,iAsk.ai,iAsk Free,free,0,,2027-01-01,https://iask.ai/students
+iaskai,iAsk.ai,iAsk Pro,paid,9.99,,2027-01-01,https://iask.ai/students
+iaskai,iAsk.ai,API – Basic,usage,,,2027-01-01,https://iask.ai/students
+iaskai,iAsk.ai,API – Regular,usage,,,2027-01-01,https://iask.ai/students
+iaskai,iAsk.ai,API – Advanced,usage,,,2027-01-01,https://iask.ai/students
+inworld-ai,Inworld AI,On-Demand,free,0,,2027-01-01,https://docs.inworld.ai/portal/billing
+inworld-ai,Inworld AI,Creator,paid,25,,2027-01-01,https://docs.inworld.ai/portal/billing
+inworld-ai,Inworld AI,Builder,paid,100,,2027-01-01,https://docs.inworld.ai/portal/billing
+inworld-ai,Inworld AI,Developer,paid,300,,2027-01-01,https://docs.inworld.ai/portal/billing
+inworld-ai,Inworld AI,Growth,paid,1500,,2027-01-01,https://docs.inworld.ai/portal/billing
+inworld-ai,Inworld AI,Enterprise,custom,,,2027-01-01,https://docs.inworld.ai/portal/billing
 promethean-ai,Promethean AI,Free,free,0,,2026-12-07,https://www.prometheanai.com/pricing
 promethean-ai,Promethean AI,Indie,paid,29,,2026-12-07,https://www.prometheanai.com/pricing
 promethean-ai,Promethean AI,Professional,paid,89.99,,2026-12-07,https://www.prometheanai.com/pricing
 promethean-ai,Promethean AI,Enterprise,custom,,,2026-12-07,https://www.prometheanai.com/pricing
-ai-dungeon,AI Dungeon,Wanderer,free,0,,2026-12-31,https://help.voyage.io/memberships-benefits
-ai-dungeon,AI Dungeon,Journey,paid,14.99,,2026-12-31,https://help.voyage.io/memberships-benefits
-ai-dungeon,AI Dungeon,Legend,paid,29.99,,2026-12-31,https://help.voyage.io/memberships-benefits
-ai-dungeon,AI Dungeon,Mythic,paid,49.99,,2026-12-31,https://help.voyage.io/memberships-benefits
-ai-dungeon,AI Dungeon,Ultimate,paid,99.99,,2026-12-31,https://help.voyage.io/memberships-benefits
-sloyd,Sloyd,Guest (Free),free,0,,2026-12-31,https://sloyd.ai/pricing
-sloyd,Sloyd,Plus,paid,15,10,2026-12-31,https://sloyd.ai/pricing
-sloyd,Sloyd,Pro,paid,50,30,2026-12-31,https://sloyd.ai/pricing
-sloyd,Sloyd,Studio / Enterprise,custom,,,2026-12-31,https://sloyd.ai/pricing
-krisp,Krisp,Free Trial,free,0,,2026-12-31,https://krisp.ai/pricing
-krisp,Krisp,Core,paid,16,8,2026-12-31,https://krisp.ai/pricing
-krisp,Krisp,Advanced,paid,30,15,2026-12-31,https://krisp.ai/pricing
-krisp,Krisp,Enterprise,custom,,,2026-12-31,https://krisp.ai/pricing
-overlay,Overlay,Free,free,0,,2026-12-31,https://support.overwolf.com/support/solutions/articles/9000176825-what-is-overwolf-
-overlay,Overlay,App Subscriptions (per app),custom,,,2026-12-31,https://support.overwolf.com/support/solutions/articles/9000176825-what-is-overwolf-
-ludoai,Ludo.ai,Free,free,0,,2026-12-31,https://ludo.ai/pricing
-ludoai,Ludo.ai,Indie,paid,20,15,2026-12-31,https://ludo.ai/pricing
-ludoai,Ludo.ai,Pro,paid,50,35,2026-12-31,https://ludo.ai/pricing
-ludoai,Ludo.ai,Studio,paid,350,300,2026-12-31,https://ludo.ai/pricing
-ludoai,Ludo.ai,Enterprise,custom,,,2026-12-31,https://ludo.ai/pricing
+ai-dungeon,AI Dungeon,Wanderer,free,0,,2027-01-01,https://help.voyage.io/memberships-benefits
+ai-dungeon,AI Dungeon,Journey,paid,14.99,,2027-01-01,https://help.voyage.io/memberships-benefits
+ai-dungeon,AI Dungeon,Legend,paid,29.99,,2027-01-01,https://help.voyage.io/memberships-benefits
+ai-dungeon,AI Dungeon,Mythic,paid,49.99,,2027-01-01,https://help.voyage.io/memberships-benefits
+ai-dungeon,AI Dungeon,Ultimate,paid,99.99,,2027-01-01,https://help.voyage.io/memberships-benefits
+sloyd,Sloyd,Guest (Free),free,0,,2027-01-01,https://sloyd.ai/pricing
+sloyd,Sloyd,Plus,paid,15,10,2027-01-01,https://sloyd.ai/pricing
+sloyd,Sloyd,Pro,paid,50,30,2027-01-01,https://sloyd.ai/pricing
+sloyd,Sloyd,Studio / Enterprise,custom,,,2027-01-01,https://sloyd.ai/pricing
+krisp,Krisp,Free Trial,free,0,,2027-01-01,https://krisp.ai/pricing
+krisp,Krisp,Core,paid,16,8,2027-01-01,https://krisp.ai/pricing
+krisp,Krisp,Advanced,paid,30,15,2027-01-01,https://krisp.ai/pricing
+krisp,Krisp,Enterprise,custom,,,2027-01-01,https://krisp.ai/pricing
+overlay,Overlay,Free,free,0,,2027-01-01,https://support.overwolf.com/support/solutions/articles/9000176825-what-is-overwolf-
+overlay,Overlay,App Subscriptions (per app),custom,,,2027-01-01,https://support.overwolf.com/support/solutions/articles/9000176825-what-is-overwolf-
+ludoai,Ludo.ai,Free,free,0,,2027-01-01,https://ludo.ai/pricing
+ludoai,Ludo.ai,Indie,paid,20,15,2027-01-01,https://ludo.ai/pricing
+ludoai,Ludo.ai,Pro,paid,50,35,2027-01-01,https://ludo.ai/pricing
+ludoai,Ludo.ai,Studio,paid,350,300,2027-01-01,https://ludo.ai/pricing
+ludoai,Ludo.ai,Enterprise,custom,,,2027-01-01,https://ludo.ai/pricing
